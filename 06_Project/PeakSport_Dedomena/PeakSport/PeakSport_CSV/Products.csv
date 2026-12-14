@@ -1,0 +1,55 @@
+ProductID,ProductName,Category,Brand,ListPrice,CostPrice
+101,Strivo Pace Runner,Running,Strivo,88.99,53.81
+102,Strivo Trail X,Running,Strivo,42.99,23.25
+103,Velox Daily 2,Running,Velox,63.99,37.97
+104,Velox Tempo,Running,Velox,127.99,76.47
+105,Strivo Cloudstep,Running,Strivo,93.99,55.34
+106,Velox Marathon Pro,Running,Velox,118.99,70.97
+107,Kinetix Run Shorts,Running,Kinetix,65.99,37.95
+108,Kinetix Run Tee,Running,Kinetix,62.99,37.67
+109,Kinetix Pro Boots,Football,Kinetix,34.99,18.94
+110,Kinetix Turf Boots,Football,Kinetix,41.99,22.77
+111,Match Ball Elite,Football,PeakSport,102.99,55.79
+112,Training Ball,Football,PeakSport,72.99,42.35
+113,Goalkeeper Gloves,Football,PeakSport,125.99,62.15
+114,Velox Court High,Basketball,Velox,84.99,46.52
+115,Velox Court Low,Basketball,Velox,42.99,24.35
+116,Indoor Ball,Basketball,PeakSport,37.99,20.01
+117,Outdoor Ball,Basketball,PeakSport,109.99,68.33
+118,Yoga Mat Pro,Fitness,PeakSport,110.99,57.7
+119,Dumbbell Set 10kg,Fitness,PeakSport,68.99,31.08
+120,Kettlebell 12kg,Fitness,PeakSport,18.99,9.56
+121,Resistance Bands,Fitness,PeakSport,103.99,49.86
+122,Foam Roller,Fitness,PeakSport,39.99,18.86
+123,Jump Rope Speed,Fitness,PeakSport,66.99,33.69
+124,Aquaro Swim Shorts,Swimming,Aquaro,43.99,19.13
+125,Aquaro Swimsuit,Swimming,Aquaro,46.99,22.4
+126,Aquaro Goggles,Swimming,Aquaro,44.99,19.14
+127,Aquaro Cap,Swimming,Aquaro,45.99,20.0
+128,Beach Towel Sport,Swimming,PeakSport,13.99,5.85
+129,Velox Helmet Air,Cycling,Velox,96.99,51.35
+130,Bike Light Set,Cycling,PeakSport,60.99,31.75
+131,Cycling Gloves,Cycling,PeakSport,18.99,10.22
+132,Cycling Jersey,Cycling,PeakSport,83.99,41.72
+133,Trailmark Hiking Boots,Outdoor & Hiking,Trailmark,61.99,34.47
+134,Trailmark Backpack 30L,Outdoor & Hiking,Trailmark,117.99,69.94
+135,Trailmark Rain Jacket,Outdoor & Hiking,Trailmark,168.99,97.61
+136,Trekking Poles,Outdoor & Hiking,PeakSport,93.99,52.74
+137,Trailmark Fleece,Outdoor & Hiking,Trailmark,83.99,49.77
+138,Thermal Bottle,Outdoor & Hiking,PeakSport,21.99,13.13
+139,Nordpeak Ski Jacket,Ski & Winter,Nordpeak,222.99,132.8
+140,Nordpeak Ski Pants,Ski & Winter,Nordpeak,216.99,135.97
+141,Ski Goggles,Ski & Winter,PeakSport,84.99,54.89
+142,Thermal Base Layer,Ski & Winter,PeakSport,77.99,47.12
+143,Kinetix Training Tee,Apparel,Kinetix,17.99,8.46
+144,Kinetix Hoodie,Apparel,Kinetix,23.99,10.79
+145,Kinetix Leggings,Apparel,Kinetix,31.99,14.85
+146,Kinetix Track Pants,Apparel,Kinetix,24.99,11.44
+147,Kinetix Tank Top,Apparel,Kinetix,14.99,6.63
+148,Kinetix Shorts,Apparel,Kinetix,37.99,14.53
+149,Sports Bra Active,Apparel,PeakSport,49.99,22.54
+150,Windbreaker Light,Apparel,PeakSport,54.99,25.29
+151,Sport Socks 3-pack,Accessories,PeakSport,20.99,8.94
+152,Gym Bag,Accessories,PeakSport,26.99,11.34
+153,Water Bottle 750ml,Accessories,PeakSport,17.99,7.4
+154,Sweatband Set,Accessories,PeakSport,12.99,4.61
