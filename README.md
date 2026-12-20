@@ -10,6 +10,7 @@
 * **18 Οκτωβρίου 2026**: Έγινε ανάθεση 4ο  Assignment στο DataCamp 💣.
 * **23 Οκτωβρίου 2026**: Έγινε ανάθεση 5ο  Assignment στο DataCamp 💥.
 * **08 Νοεμβρίου 2026**: Έγιναν ανάθεση 6ο,7ο,8ο  Assignment στο DataCamp 💻.
+* **08 Νοεμβρίου 2026**: Έγιναν ανάθεση 6ο,7ο,8ο  Assignment στο DataCamp 💻.
 
 Ολοκληρώστε τα με σειρά προθεσμίας
 1.	Introduction to SQL | Completed ✅
@@ -17,9 +18,20 @@
 3.	Introduction to SQL Server | Completed ✅
 4.	Data Analysis in Excel – | Completed ✅
 5.	Joining Data in SQL – | Completed ✅
-6.	Data Manipulation in SQL – ⚠️ προθεσμία 26/11
-7.	Database Design – ⚠️ προθεσμία 26/11
-8.	Introduction to R - ⚠️ προθεσμία 26/11
+6.	Data Manipulation in SQL – | Completed ✅
+7.	Database Design – | Completed ✅
+8.	Introduction to R - | Completed ✅
+9. Introduction to Regression in R  | Completed ✅
+10. Intermediate Regression in R  | Completed ✅
+11. Hypothesis Testing in R  | Completed ✅
+12. AI for Data Analysts ⚠️ προθεσμία 31/12
+13. Understanding Machine Learning ⚠️ προθεσμία 16/01
+14. Μachine Learning with Tree-Based Models in R - Single Chapter - Classification Trees ⚠️ προθεσμία 16/01
+15. Introduction to Power BI ⚠️ προθεσμία 16/01
+16. Introduction to DAX in Power BI - Single Chapter - Getting Started with DAX ⚠️ προθεσμία 16/01
+17. Data Visualization in Excel ⚠️ προθεσμία 16/01
+18. Introduction to Data Visualization with ggplot2 - Introduction ⚠️ προθεσμία 16/01
+
 
 
 ## 📌 Υλικό Μαθήματος
